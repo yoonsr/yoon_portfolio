@@ -113,7 +113,7 @@
      stack: "spring-boot · react · mysql · 가비아 클라우드",
      href: "https://meatkg.co.kr/",
      summary:
-       "쇼핑몰·관리자·결제·외부 연동까지 혼자 개발해 운영 중입니다.",
+       "쇼핑몰·관리자·결제·외부 연동까지 혼자 개발했습니다.",
      flow: [
        "React (쇼핑몰 · 관리자)",
        "  → Spring Boot API → MySQL",
